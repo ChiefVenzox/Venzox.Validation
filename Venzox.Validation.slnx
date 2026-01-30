@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Venzox.Validation.Demo/Venzox.Validation.Demo.csproj" />
+  <Project Path="Venzox.Validation/Venzox.Validation.csproj" />
+</Solution>
